@@ -2,7 +2,6 @@
 
 **Beba água sem precisar lembrar.** O Sip Reminder avisa no celular e no pulso na hora certa, registra cada copo com um toque e mostra quanto falta para a meta do dia. É leve, funciona offline e não manda nenhum dado para fora do aparelho.
 
-[![Baixar APK](https://img.shields.io/github/v/release/ariwired/sip-reminder?label=baixar%20APK&color=4f8ef7)](https://github.com/ariwired/sip-reminder/releases/latest)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84)
 
 <p align="center">
