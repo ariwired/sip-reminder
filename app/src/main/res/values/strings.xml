@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sip Reminder</string>
+    <string name="widget_description">Total de água de hoje e botões para registrar</string>
+    <string name="goal_sources">• Água: peso (kg) × 35 ml, arredondado a 50 ml. Orientação citada pela EBSERH (rede federal de hospitais universitários):\nhttps://www.gov.br/ebserh/pt-br/comunicacao/noticias/dicas-refrescantes-para-um-verao-mais-saudavel\n\n• 60 anos ou mais: no mínimo 2 litros por dia (Ministério da Saúde, Alimentação saudável para a pessoa idosa):\nhttps://bvsms.saude.gov.br/bvs/publicacoes/alimentacao_saudavel_idosa_profissionais_saude.pdf\n\n• IMC = peso ÷ altura². Faixas de adultos do Ministério da Saúde/Conitec (PCDT de Sobrepeso e Obesidade em Adultos): baixo peso abaixo de 18,5; adequado de 18,5 a 24,9; sobrepeso de 25 a 29,9; obesidade grau I de 30 a 34,9, grau II de 35 a 39,9 e grau III a partir de 40.\nhttps://www.gov.br/conitec/pt-br/midias/protocolos/resumidos/PCDTResumidodeSobrepesoObesidade.pdf.pdf/@@download/file\n\n• 60 anos ou mais: faixas do SISVAN (baixo peso até 22; adequado acima de 22 e abaixo de 27; sobrepeso a partir de 27):\nhttp://tabnet.datasus.gov.br/cgi/SISVAN/CNV/notas_sisvan.html\n\nA altura só entra no IMC; o cálculo da água usa o peso. O IMC não distingue gordura de massa muscular. A necessidade aumenta com calor e atividade física. Quem tem doença nos rins ou no coração, ou retém líquidos, deve seguir a quantidade indicada pelo médico.</string>
+    <string name="back">Voltar</string>
+    <string name="settings">Ajustes</string>
+    <string name="today">Hoje</string>
+    <string name="other_amount_hint">Outra quantidade (ml)</string>
+    <string name="add">Adicionar</string>
+    <string name="undo_last">Desfazer</string>
+    <string name="quick_hint">Segure um botão para mudar o valor</string>
+    <string name="how_much_title">Quanto devo beber?</string>
+    <string name="calculate">Calcular</string>
+    <string name="reminders">Lembretes</string>
+    <string name="remind_to_drink">Lembrar de beber água</string>
+    <string name="enable_reminders">Ativar lembretes</string>
+    <string name="every">A cada</string>
+    <string name="time_window">Horário</string>
+    <string name="until">até</string>
+    <string name="daily_goal">Meta diária</string>
+    <string name="change">Alterar</string>
+    <string name="stop_at_goal">Parar ao atingir a meta</string>
+    <string name="battery_warning">A otimização de bateria pode atrasar os lembretes. Toque para liberar.</string>
+    <string name="last_7_days">Últimos 7 dias</string>
+    <string name="see_history">Ver histórico</string>
+    <string name="history">Histórico</string>
+    <string name="previous_month">Mês anterior</string>
+    <string name="next_month">Próximo mês</string>
+    <string name="calendar_legend">Cor mais forte = mais perto da meta · ✓ meta atingida. Toque em um dia para ver os registros.</string>
+    <string name="period">Período</string>
+    <string name="month">Mês</string>
+    <string name="list_hint">Toque em um dia para ver e corrigir os registros.</string>
+    <string name="no_records_period">Nenhum registro neste período.</string>
+    <string name="backup">Backup</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="import_csv">Importar CSV</string>
+    <string name="export_note">A exportação inclui todos os registros, independentemente do filtro.</string>
+    <string name="goal_title">Meta diária</string>
+    <string name="calc_by_weight">Calcular pelo peso</string>
+    <string name="adults_only">Para adultos (18 anos ou mais).</string>
+    <string name="weight_hint">Peso (kg), ex.: 70,5</string>
+    <string name="height_hint">Altura (cm), ex.: 170</string>
+    <string name="age_hint">Idade (opcional)</string>
+    <string name="use_as_goal">Usar como meta</string>
+    <string name="set_manually">Ou defina manualmente</string>
+    <string name="manual_goal_hint">Meta (ml), 1000 a 5000</string>
+    <string name="save">Salvar</string>
+    <string name="how_calculated">Como é calculado</string>
+    <string name="water_goal">Meta de água</string>
+    <string name="water_goal_desc">Calcula a quantidade diária pelo peso e mostra o IMC, com base em fontes do governo.</string>
+    <string name="calc_or_change_goal">Calcular ou alterar meta</string>
+    <string name="battery">Bateria</string>
+    <string name="release_battery">Liberar da otimização de bateria</string>
+    <string name="notif_and_watch">Notificação e relógio</string>
+    <string name="watch_steps">1. Toque em Testar notificação. O app precisa notificar uma vez para aparecer no Mi Fitness.\n2. No Mi Fitness, em notificações do relógio, ative este app.\n3. Em celulares Xiaomi, abra as configurações do app, ative o Início automático e escolha Sem restrições em Economia de bateria.</string>
+    <string name="test_notification">Testar notificação</string>
+    <string name="open_app_settings">Abrir configurações do app</string>
+    <string name="water_today">Água hoje</string>
+    <string name="arrow_prev">‹</string>
+    <string name="arrow_next">›</string>
+    <string name="tile_label">Beber água</string>
+    <string name="pause_1h">Pausar 1 h</string>
+    <string name="resume">Retomar</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7DB7FF</color>
+    <color name="on_primary">#08213F</color>
+    <color name="tonal">#1F3048</color>
+    <color name="on_tonal">#CFE3FF</color>
+    <color name="bg">#0F1418</color>
+    <color name="card">#181F26</color>
+    <color name="field">#212A33</color>
+    <color name="divider">#26303A</color>
+    <color name="text">#E6EBF0</color>
+    <color name="text_muted">#9AA6B2</color>
+    <color name="track">#2A3541</color>
+    <color name="warning">#FFB95C</color>
+</resources>
